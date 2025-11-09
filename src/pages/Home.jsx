@@ -4,6 +4,7 @@ import Hero from "../components/sections/Hero";
 import NewsDisplay from "../components/sections/NewsDisplay";
 import CategoryDisplay from "../components/sections/CategoryDisplay"
 import CatalogDisplay from "../components/sections/CatalogDisplay"
+import GenderDisplay from "../components/sections/GenderDisplay";
 
 const Home = () => {
   return (
@@ -15,6 +16,7 @@ const Home = () => {
           <NewsDisplay />
         </div>
         <CategoryDisplay />
+        <GenderDisplay />
         <CatalogDisplay />
       </div>
     </>

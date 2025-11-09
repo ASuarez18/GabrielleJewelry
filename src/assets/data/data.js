@@ -72,15 +72,28 @@ export const categories = [
     id: 1,
     name: "Gargantillas",
     img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C2'
-  },  
+  },
   {
     id: 3,
     name: "Dijes",
     img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C3'
-  },  
-  // {
-  //   id: 4,
-  //   name: "Accesorios",
-  //   img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C4'
-  // },  
+  },
+  {
+    id: 4,
+    name: "Accesorios",
+    img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C4'
+  },
+]
+
+export const genders = [
+  {
+    id: 0,
+    name: "Hombre",
+    img: "https://placehold.co/600x600/5478bf/FFFFFF?text=H"
+  },
+  {
+    id: 1,
+    name: "Mujer",
+    img: "https://placehold.co/600x600/bf54b4/FFFFFF?text=M"
+  },
 ]
