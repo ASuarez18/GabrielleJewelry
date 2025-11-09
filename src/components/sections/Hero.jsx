@@ -57,9 +57,9 @@ const Hero = () => {
   // Loading placeholder
   if (!highlight) {
     return (
-      <div className="w-full sm:w-[62vw] h-[215px] sm:h-[55vh] relative bg-gray-200 animate-pulse">
+      <div className="w-full md:w-[62vw] h-[215px] md:h-[55vh] relative bg-gray-200 animate-pulse">
         <div className="w-full h-full bg-black/70 absolute inset-0 flex flex-col justify-center items-center">
-          <h2 className="text-white text-3xl sm:text-7xl font-bold text-center">
+          <h2 className="text-white text-3xl md:text-7xl font-bold text-center">
             Cargando...
           </h2>
         </div>
@@ -68,17 +68,17 @@ const Hero = () => {
   }
 
   return (
-    <div className=" group w-full sm:w-[62vw] h-[215px] sm:h-[55vh] relative hover:cursor-pointer">
+    <div className="group w-full md:w-[62vw] h-[215px] md:h-[55vh] relative hover:cursor-pointer">
       <img
         src={highlight.imgs[0]}
         alt={`Destacado del dia - ${highlight.name}`}
         className="w-full h-full object-cover"
       />
       <div className="w-full h-full bg-black/70 absolute inset-0 flex flex-col justify-center items-center group-hover:bg-black/45 transition-colors duration-300 ease-in-out">
-        <h2 className="text-white text-3xl group-hover:text-8xl sm:text-7xl font-bold text-center transition-all duration-200 ease-in-out">
+        <h2 className="zen-old-mincho-semibold text-white text-5xl sm:text-6xl group-hover:text-8xl md:text-7xl font-bold text-center transition-all duration-200 ease-in-out">
           {highlight.name}
         </h2>
-        <h4 className="text-white sm:text-2xl group-hover:text-3xl -mt sm:mt-1 mx-2 font-medium text-center leading-4 transition-all duration-200 ease-in-out">
+        <h4 className="ibm-plex-serif-regular text-white text-xl sm:text-3xl  group-hover:text-3xl -mt md:mt-1 mx-2 font-medium text-center leading-4 transition-all duration-200 ease-in-out">
           {highlight.description}
         </h4>
       </div>

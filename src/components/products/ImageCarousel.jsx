@@ -1,8 +1,10 @@
 import React from 'react'
 
-const ImageCarousel = () => {
+const ImageCarousel = ({ imgs }) => {
   return (
-    <div>ImageCarousel</div>
+    <div>
+      
+    </div>
   )
 }
 

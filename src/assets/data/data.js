@@ -39,7 +39,7 @@ export const products = [
   {
     id: 2,
     name: "name2",
-    sku: 1111,
+    sku: 2222,
     category: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/0000FF/FFFFFF?text=N2', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
@@ -47,10 +47,18 @@ export const products = [
   {
     id: 3,
     name: "name3",
-    sku: 1111,
+    sku: 3333,
     category: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/FFFF00/000000?text=N3', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
+  },
+  {
+    id: 4,
+    name: "name4",
+    sku: 4444,
+    category: 0,
+    description: "description",
+    imgs: ['https://placehold.co/600x600/909/000000?text=N4', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
   },
 ]
 
@@ -70,4 +78,9 @@ export const categories = [
     name: "Dijes",
     img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C3'
   },  
+  // {
+  //   id: 4,
+  //   name: "Accesorios",
+  //   img: 'https://placehold.co/600x600/00FFFF/FFFFFF?text=C4'
+  // },  
 ]

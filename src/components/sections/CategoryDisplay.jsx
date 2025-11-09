@@ -1,9 +1,10 @@
 import { categories } from "../../assets/data/data";
 
 const CategoryDisplay = () => {
+  // TODO Change all sm: to lg: 
   return (
     <>
-      <div className="w-full sm:flex sm:flex-row gap-2 sm:h-[18vh] hidden">
+      <div className="w-full lg:flex lg:flex-row gap-2 lg:h-[18vh] hidden">
         {categories.map((category, index) => (
           <div
             key={index}
@@ -15,7 +16,7 @@ const CategoryDisplay = () => {
               className="w-full h-full object-cover"
             />
             <div className="w-full h-full bg-black/70 absolute inset-0 flex justify-center items-center group-hover:bg-black/45 transition-colors duration-300 ease-in-out">
-              <h2 className="text-white text-3xl group-hover:text-6xl sm:text-5xl font-bold text-center transition-all duration-200 ease-in-out">
+              <h2 className="zen-old-mincho-semibold text-white text-3xl group-hover:text-6xl lg:text-5xl font-bold text-center transition-all duration-200 ease-in-out">
                 {category.name}
               </h2>
             </div>
@@ -23,7 +24,7 @@ const CategoryDisplay = () => {
         ))}
       </div>
 
-      <div className="w-full flex flex-row gap-2 h-[20vh] sm:hidden">
+      <div className="w-full flex flex-row gap-2 h-[20vh] lg:hidden">
         <div className="group relative w-1/2 hover:cursor-pointer">
           <img
             src={categories[0].img}
@@ -31,7 +32,7 @@ const CategoryDisplay = () => {
             className="w-full h-full object-cover"
           />
           <div className="w-full h-full bg-black/70 absolute inset-0 flex justify-center items-center transition-colors duration-300 ease-in-out">
-            <h2 className="text-white text-3xl font-bold text-center transition-all duration-200 ease-in-out">
+            <h2 className="text-white text-3xl md:text-4xl font-bold text-center transition-all duration-200 ease-in-out">
               {categories[0].name}
             </h2>
           </div>
@@ -49,8 +50,8 @@ const CategoryDisplay = () => {
               />
               <div className="w-full h-full bg-black/70 absolute inset-0 flex justify-center items-center  transition-colors duration-300 ease-in-out">
                 <h2
-                  className={`text-white ${
-                    index === 0 ? "text-2xl" : "text-3xl"
+                  className={`zen-old-mincho-semibold text-white ${
+                    index === 0 ? "text-2xl md:text-4xl" : "text-3xl md:text-4xl"
                   } font-bold text-center transition-all duration-200 ease-in-out`}
                 >
                   {category.name}
