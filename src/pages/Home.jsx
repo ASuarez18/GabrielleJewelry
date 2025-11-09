@@ -2,8 +2,8 @@ import React from "react";
 import Navbar from "../components/layout/Navbar";
 import Hero from "../components/sections/Hero";
 import NewsDisplay from "../components/sections/NewsDisplay";
-import CategoryDisplay from "../components/sections/CategoryDisplay"
-import CatalogDisplay from "../components/sections/CatalogDisplay"
+import CategoryDisplay from "../components/sections/CategoryDisplay";
+import CatalogDisplay from "../components/sections/CatalogDisplay";
 import GenderDisplay from "../components/sections/GenderDisplay";
 
 const Home = () => {
@@ -15,8 +15,10 @@ const Home = () => {
           <Hero />
           <NewsDisplay />
         </div>
-        <CategoryDisplay />
-        <GenderDisplay />
+        <div className="flex flex-col lg:flex-row gap-2">
+          <CategoryDisplay />
+          <GenderDisplay />
+        </div>
         <CatalogDisplay />
       </div>
     </>
