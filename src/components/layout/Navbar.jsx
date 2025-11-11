@@ -6,11 +6,11 @@ import Filter from '../products/Filter'
 const Navbar = () => {
   return (
     <>
-      <div className="w-full h-[8vh] shadow-lg flex flex-row justify-between items-center">
+      <nav className="w-full bg-white h-[8vh] shadow-lg flex flex-row justify-between items-center fixed top-0 z-10">
         <img src={logo} alt="Gabrielle Silver Logo"  className="h-full ml-2 sm:ml-5 "/>
         <Searchbar />
         <Filter/>
-      </div>
+      </nav>
     </>
   );
 };

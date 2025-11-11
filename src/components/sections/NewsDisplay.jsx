@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { products } from "../../assets/data/data";
 
-const NewsDisplay = () => {
+const NewsDisplay = ({ selectProduct }) => {
   const [newProducts, setNewProducts] = useState(null);
   const titles = ["Lo más reciente", "Nuevo lanzamiento"];
 
@@ -24,7 +24,7 @@ const NewsDisplay = () => {
   return (
     <div className="flex flex-row md:flex-col gap-2 w-full md:w-[38vw] h-[100px] md:h-full">
       {newProducts && newProducts.map((product, index) => (
-        <div key={index} className="group relative w-[50%] md:w-full h-full md:h-[calc(50% - 4px)] md:min-h-0 hover:cursor-pointer">
+        <div key={index} onClick={() => selectProduct(product)} className="group relative w-[50%] md:w-full h-full md:h-[calc(50% - 4px)] md:min-h-0 hover:cursor-pointer">
           <img
             src={product.imgs[0]}
             alt={`Novedad ${index}`}

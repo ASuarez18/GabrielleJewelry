@@ -25,6 +25,7 @@ export const products = [
     name: "name0",
     sku: 1111,
     category: 0,
+    gender: 1,
     description: "description",
     imgs: ['https://placehold.co/600x600/FF0000/FFFFFF?text=N0', 'https://placehold.co/600x600/FF0000/FFFFFF?text=N02', 'https://placehold.co/600x600/FF0000/FFFFFF?text=N03']
   },
@@ -33,6 +34,7 @@ export const products = [
     name: "name1",
     sku: 1111,
     category: 0,
+    gender: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/00FF00/FFFFFF?text=N1', 'https://placehold.co/600x600/00FF00/FFFFFF?text=N12', 'https://placehold.co/600x600/00FF00/FFFFFF?text=N13']
   },
@@ -41,6 +43,7 @@ export const products = [
     name: "name2",
     sku: 2222,
     category: 0,
+    gender: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/0000FF/FFFFFF?text=N2', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
   },
@@ -49,6 +52,7 @@ export const products = [
     name: "name3",
     sku: 3333,
     category: 0,
+    gender: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/FFFF00/000000?text=N3', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
   },
@@ -57,6 +61,7 @@ export const products = [
     name: "name4",
     sku: 4444,
     category: 0,
+    gender: 0,
     description: "description",
     imgs: ['https://placehold.co/600x600/909/000000?text=N4', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
   },

@@ -3,7 +3,7 @@ import { genders } from "../../assets/data/data";
 
 const GenderDisplay = () => {
   return (
-    <div className="w-full h-[8vh]  lg:h-[25vh] flex flex-row gap-2">
+    <div className="w-full h-[8vh] lg:h-[25vh] flex flex-row gap-2">
       {genders.map((gender, index) => (
         <div key={index} className="group relative w-1/2 hover:cursor-pointer">
           <img

@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { products } from "../../assets/data/data";
 
-const Hero = () => {
+const Hero = ({ selectProduct }) => {
   const [highlight, setHighlight] = useState(null);
 
   /**
@@ -68,7 +68,7 @@ const Hero = () => {
   }
 
   return (
-    <div className="group w-full md:w-[62vw] h-[215px] md:h-[55vh] relative hover:cursor-pointer">
+    <div onClick={() => selectProduct(highlight)} className="group w-full md:w-[62vw] h-[215px] md:h-[55vh] relative hover:cursor-pointer">
       <img
         src={highlight.imgs[0]}
         alt={`Destacado del dia - ${highlight.name}`}
