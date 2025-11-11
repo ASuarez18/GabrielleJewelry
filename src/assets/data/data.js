@@ -54,7 +54,7 @@ export const products = [
     category: 0,
     gender: 0,
     description: "description",
-    imgs: ['https://placehold.co/600x600/FFFF00/000000?text=N3', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
+    imgs: ['https://placehold.co/600x600/FFFF00/000000?text=N3', 'https://placehold.co/600x600/FFFF00/000000?text=N32', 'https://placehold.co/600x600/FFFF00/000000?text=N33']
   },
   {
     id: 4,
@@ -63,7 +63,7 @@ export const products = [
     category: 0,
     gender: 0,
     description: "description",
-    imgs: ['https://placehold.co/600x600/909/000000?text=N4', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N22', 'https://placehold.co/600x600/0000FF/FFFFFF?text=N23']
+    imgs: ['https://placehold.co/600x600/909/000000?text=N4', 'https://placehold.co/600x600/909/000000?text=N42', 'https://placehold.co/600x600/909/000000?text=N43']
   },
 ]
 
