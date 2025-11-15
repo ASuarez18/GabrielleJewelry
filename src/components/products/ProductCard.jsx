@@ -15,7 +15,7 @@ const ProductCard = ({ product }) => {
         />
       </div>
       <div className="flex justify-center items-center h-[15%] border-t-3">
-        <h3 className="ibm-plex-serif-medium text-2xl">{product.name}</h3>
+        <h3 className="ibm-plex-serif-medium text-2xl mb-2">{product.name}</h3>
       </div>
     </div>
   );
